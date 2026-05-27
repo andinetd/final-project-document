@@ -1,0 +1,91 @@
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Overview}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Statement of the Problem}{1}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Background Context}{1}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Current Challenges}{1}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Impact on Project Outcomes}{4}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}Objectives}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}General Objective}{4}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Specific Objectives}{4}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}Scope and Limitation}{7}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Scope: In Scope}{7}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Scope: Out of Scope}{8}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Methodology}{9}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Development Approach}{9}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}System Design and Implementation Strategy}{10}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Technology Stack}{11}{subsection.1.5.3}%
+\contentsline {subsection}{\numberline {1.5.4}Development Workflow}{12}{subsection.1.5.4}%
+\contentsline {section}{\numberline {1.6}Plan of Activities}{12}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Project Timeline Overview}{12}{subsection.1.6.1}%
+\contentsline {paragraph}{Table 1.1: Project Duration Estimation}{12}{section*.2}%
+\contentsline {subsection}{\numberline {1.6.2}Key Milestones}{13}{subsection.1.6.2}%
+\contentsline {section}{\numberline {1.7}Budget Required}{13}{section.1.7}%
+\contentsline {subsection}{\numberline {1.7.1}Estimated Resource Costs}{13}{subsection.1.7.1}%
+\contentsline {subsection}{\numberline {1.7.2}Cost Optimization Strategies}{14}{subsection.1.7.2}%
+\contentsline {section}{\numberline {1.8}Significance of the Study}{14}{section.1.8}%
+\contentsline {subsection}{\numberline {1.8.1}Contributions to Software Engineering Practice}{14}{subsection.1.8.1}%
+\contentsline {subsection}{\numberline {1.8.2}Research Contributions}{15}{subsection.1.8.2}%
+\contentsline {subsection}{\numberline {1.8.3}Industry Impact}{15}{subsection.1.8.3}%
+\contentsline {chapter}{\numberline {2}Review of Related Literature}{16}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Overview}{16}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Contemporary Challenges in SDLC Management}{16}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Requirement Engineering Challenges}{16}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Project Estimation and Planning Deficiencies}{17}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Documentation and Knowledge Management Challenges}{18}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Tool Fragmentation and Integration Challenges}{18}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}Artificial Intelligence in Software Engineering}{19}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Overview of AI Applications in Software Development}{19}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Natural Language Processing for Requirement Engineering}{19}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}AI-Driven Project Planning and Estimation}{20}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}AI for Automated Test Generation}{21}{subsection.2.3.4}%
+\contentsline {section}{\numberline {2.4}Review of Existing SDLC Tools and Platforms}{21}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Emerging AI-Integrated Platforms}{23}{subsection.2.4.1}%
+\contentsline {section}{\numberline {2.5}Theoretical Frameworks and Foundational Concepts}{24}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Retrieval-Augmented Generation (RAG)}{24}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Knowledge Graphs and Semantic Linking}{24}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Microservices Architecture and Modular Design}{24}{subsection.2.5.3}%
+\contentsline {subsection}{\numberline {2.5.4}Human-AI Collaboration and Automation Theory}{25}{subsection.2.5.4}%
+\contentsline {subsection}{\numberline {2.5.5}Continuous Documentation and Living Documentation}{25}{subsection.2.5.5}%
+\contentsline {section}{\numberline {2.6}Identified Research Gaps}{26}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Summary of Literature Review}{27}{section.2.7}%
+\contentsline {chapter}{\numberline {3}Problem Analysis and Modeling}{28}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Overview}{28}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Existing System and Its Problems}{28}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Description of the Existing System}{28}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Root Cause Analysis of Problems}{29}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Summary of Existing System Deficiencies}{30}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Specifying the Requirements of the Proposed Solution}{31}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Requirement Elicitation Process}{31}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Stakeholder Identification}{31}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Requirements Overview}{32}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}System Modeling}{33}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Functional Requirements}{33}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Non-Functional Requirements}{39}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Use Cases}{41}{subsection.3.4.3}%
+\contentsline {subsubsection}{\numberline {3.4.3.1}Actor Identification}{41}{subsubsection.3.4.3.1}%
+\contentsline {subsubsection}{\numberline {3.4.3.2}Use Case Diagram}{41}{subsubsection.3.4.3.2}%
+\contentsline {subsubsection}{\numberline {3.4.3.3}Use Case Descriptions}{44}{subsubsection.3.4.3.3}%
+\contentsline {subsection}{\numberline {3.4.4}Dynamic Models of a System}{66}{subsection.3.4.4}%
+\contentsline {subsubsection}{\numberline {3.4.4.1}Sequence Diagrams}{66}{subsubsection.3.4.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.4.2}State Machine Diagrams}{68}{subsubsection.3.4.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.4.3}Activity Diagrams}{69}{subsubsection.3.4.4.3}%
+\contentsline {subsubsection}{\numberline {3.4.4.4}Collaboration Diagrams}{70}{subsubsection.3.4.4.4}%
+\contentsline {section}{\numberline {3.5}Model Validation}{70}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Requirement Validation}{71}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Model Validation}{72}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Identified Gaps and Resolutions}{72}{subsection.3.5.3}%
+\contentsline {chapter}{\numberline {4}System Design}{73}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Overview}{73}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Specifying the Design Goals}{73}{section.4.2}%
+\contentsline {section}{\numberline {4.3}System Design}{76}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Proposed Software Architecture}{76}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Subsystem Decomposition}{78}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Database Design}{82}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {4.3.4}Deployment Diagram}{85}{subsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.3.5}User Interface Design}{87}{subsection.4.3.5}%
+\contentsline {subsection}{\numberline {4.3.6}System Integration}{89}{subsection.4.3.6}%
+\contentsline {subsection}{\numberline {4.3.7}Security Design}{90}{subsection.4.3.7}%
+\contentsline {section}{\numberline {4.4}Verifying the Requirements in the Design}{92}{section.4.4}%
+\contentsline {chapter}{References}{96}{chapter*.3}%
+\contentsline {chapter}{\numberline {A}Appendix A: Stakeholder Interview Protocols}{99}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Appendix B: Quantitative Team Survey Questionnaire}{101}{appendix.B}%
